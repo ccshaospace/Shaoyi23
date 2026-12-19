@@ -10,7 +10,7 @@
 
 I'm a frontend developer based in Hangzhou who likes turning small ideas into polished tools — AI applications, browser extensions, and frontend infrastructure.
 
-- 🔭 **Selected work:** [TravelAssistant](https://github.com/Shaoyi23/TravelAssistant) — an AI travel planner; [smart-bookmark-manager](https://github.com/Shaoyi23/smart-bookmark-manager) — a Chrome bookmark extension; [fe-observe-sdk](https://github.com/Shaoyi23/fe-observe-sdk) — a lightweight frontend observability SDK.
+- 🔭 **Selected work:** [TravelAssistant](https://github.com/Shaoyi23/TravelAssistant) — an AI travel planner ([live demo](https://travel-assistant-lovat.vercel.app)); [smart-bookmark-manager](https://github.com/Shaoyi23/smart-bookmark-manager) — a Chrome bookmark extension; [fe-observe-sdk](https://github.com/Shaoyi23/fe-observe-sdk) — a lightweight frontend observability SDK ([npm](https://www.npmjs.com/package/compass-fe-observe-sdk)).
 - 🌱 **Exploring:** TypeScript, React, AI applications, and developer tooling.
 - 💬 **Ask me about:** frontend engineering, browser extensions, or building AI-powered products.
 - 📍 **Based in:** Hangzhou, China

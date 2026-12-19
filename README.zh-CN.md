@@ -10,7 +10,7 @@
 
 坐标杭州，偏前端的开发者。喜欢把小想法做成完整、好用的小工具——AI 应用、浏览器扩展和前端基础设施。
 
-- 🔭 **近期项目：**[TravelAssistant](https://github.com/Shaoyi23/TravelAssistant) —— AI 旅行规划助手；[smart-bookmark-manager](https://github.com/Shaoyi23/smart-bookmark-manager) —— Chrome 智能书签管理插件；[fe-observe-sdk](https://github.com/Shaoyi23/fe-observe-sdk) —— 轻量前端可观测性 SDK。
+- 🔭 **近期项目：**[TravelAssistant](https://github.com/Shaoyi23/TravelAssistant) —— AI 旅行规划助手（[在线体验](https://travel-assistant-lovat.vercel.app)）；[smart-bookmark-manager](https://github.com/Shaoyi23/smart-bookmark-manager) —— Chrome 智能书签管理插件；[fe-observe-sdk](https://github.com/Shaoyi23/fe-observe-sdk) —— 轻量前端可观测性 SDK（[npm](https://www.npmjs.com/package/compass-fe-observe-sdk)）。
 - 🌱 **正在关注：**TypeScript、React、AI 应用与前端工程化。
 - 💬 **可以聊：**前端开发、浏览器扩展、AI 产品的落地实践。
 - 📍 **坐标：**杭州
