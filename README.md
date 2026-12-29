@@ -6,7 +6,7 @@
 
 <p align="right"><a href="./README.zh-CN.md">简体中文</a></p>
 
-## Hi, I'm YcShaw 👋
+## Hi, I'm Lando 👋
 
 I'm a frontend developer based in Hangzhou who likes turning small ideas into polished tools — AI applications, browser extensions, and frontend infrastructure.
 
