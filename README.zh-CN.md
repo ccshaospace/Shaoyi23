@@ -6,7 +6,7 @@
 
 <p align="right"><a href="./README.md">English</a></p>
 
-## 你好，我是 YcShaw 👋
+## 你好，我是 CC 👋
 
 坐标杭州，偏前端的开发者。喜欢把小想法做成完整、好用的小工具——AI 应用、浏览器扩展和前端基础设施。
 
